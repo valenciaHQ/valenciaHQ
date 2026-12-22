@@ -2,13 +2,13 @@
 <h3 align="center">Software engineer, doing JS stack</h3>
 <h4 align="center">🚨🚨Open to freelance🚨🚨</h3>
 
-- 🔭 I’m currently working on [Bondly](https://www.bondly.com/)
+- 🔭 I’m currently working at **Grupo Petersen** as a Full Stack Developer (React, Java, AWS)
 
 - 👨‍💻 All of my projects are available at [www.valenciahq.com](www.valenciahq.com)
 
 - 📫 How to reach me **alejandro.d.valencia@gmail.com**
 
-- 📄 Know about my experiences [https://www.pdfhost.net/index.php?Action=Download&File=14a5045a1b8870f2a676207eda5dc69d](https://www.pdfhost.net/index.php?Action=Download&File=14a5045a1b8870f2a676207eda5dc69d)
+- 📄 Know about my experiences [www.valenciahq.com/resume](https://www.valenciahq.com/resume)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
